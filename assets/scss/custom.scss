@@ -592,6 +592,11 @@
     color: var(--color-grey);
   }
 
+  .training-past-materials {
+    display: block;
+    font-size: 0.85rem;
+  }
+
   .dark .training-past-date,
   .dark .training-past-meta,
   .dark .training-year-heading {

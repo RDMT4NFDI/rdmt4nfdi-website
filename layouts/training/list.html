@@ -79,7 +79,7 @@
         "@id" (printf "%s-course" $anchor)
         "http://purl.org/dc/terms/conformsTo" (dict "@id" "https://bioschemas.org/profiles/Course/1.0-RELEASE" "@type" "CreativeWork")
         "name" .title
-        "description" (strings.TrimSpace .description)
+        "description" (.description | markdownify | plainify | strings.TrimSpace)
         "url" $anchor
         "inLanguage" .language
         "provider" $provider
@@ -119,7 +119,7 @@
         {{ with .level }}<span><i class="fas fa-signal" aria-hidden="true"></i> {{ . }}</span>{{ end }}
         {{ with .audience }}<span><i class="fas fa-users" aria-hidden="true"></i> {{ . }}</span>{{ end }}
       </p>
-      <p class="training-description">{{ .description }}</p>
+      <p class="training-description">{{ .description | markdownify }}</p>
       {{ with .prerequisites }}<p class="training-detail"><strong>Prerequisites:</strong> {{ . }}</p>{{ end }}
       {{ with .instructors }}<p class="training-detail"><strong>{{ cond (gt (len .) 1) "Trainers" "Trainer" }}:</strong> {{ delimit . ", " }}</p>{{ end }}
       {{ with .lessons }}<p class="training-detail"><strong>{{ cond (gt (len .) 1) "Training materials" "Training material" }}:</strong> {{ range $i, $l := . }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.name }}</a>{{ end }}</p>{{ end }}

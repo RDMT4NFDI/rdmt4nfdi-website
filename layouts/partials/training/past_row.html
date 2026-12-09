@@ -9,5 +9,6 @@
   <span class="training-past-main">
     <span class="training-past-title">{{ $t.title }}</span>
     <span class="training-past-meta">{{ index $.modeNames $t.mode | default $t.mode }} · {{ index $.langNames $t.language | default $t.language }}{{ with $t.level }} · {{ . }}{{ end }}{{ with $t.instructors }} · {{ delimit . ", " }}{{ end }}</span>
+    {{ with $t.lessons }}<span class="training-past-materials">{{ cond (gt (len .) 1) "Materials" "Material" }}: {{ range $i, $l := . }}{{ if $i }} · {{ end }}<a href="{{ $l.url }}">{{ $l.name }}</a>{{ end }}</span>{{ end }}
   </span>
 </li>
