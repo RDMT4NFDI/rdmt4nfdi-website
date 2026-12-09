@@ -192,6 +192,9 @@ trainings:
     audience: "Research data management, NFDI consortia"
     instructors: ["Rabea Müller"]
     keywords: [Git, Version control]
+    lessons:
+      - name: "Library Carpentry: Introduction to Git"
+        url: "https://librarycarpentry.github.io/lc-git/"
     participants: 10
 
   - id: "2025-11-11-python"
@@ -209,6 +212,11 @@ trainings:
     audience: "Research data management, NFDI consortia"
     instructors: ["Rabea Müller", "Justine Vandendorpe"]
     keywords: [Python]
+    lessons:
+      - name: "Python Basics (Zenodo)"
+        url: "https://doi.org/10.5281/zenodo.17422255"
+      - name: "Introduction to pandas (Zenodo)"
+        url: "https://doi.org/10.5281/zenodo.17422341"
     participants: 6
 
   - id: "2025-11-06-data-protection"
