@@ -56,10 +56,10 @@ trainings:
       project boards, and collaborating through forks, pull requests and reviews.
       These competencies will be needed to use the upcoming
       [RDMTraining4NFDI OER templates](https://rdmt.services.base4nfdi.de/services/).
-    start: "2027-02-17"
-    end: "2027-02-18"
+    start: "2027-02-17T12:00:00+01:00"
+    end: "2027-02-18T13:00:00+01:00"
     mode: onsite
-    location: "ZB MED – Information Centre for Life Sciences"
+    location: "ZB MED – Information Centre for Life Sciences, Room R413 (Marie Curie)"
     address:
       street: "Gleueler Straße 60"
       postcode: "50931"
