@@ -29,6 +29,18 @@ sections:
       title: Templates for OER
       text: |
         Would you like to create or refine an RDM training? With a range of partners within the community, we are currently developing OER templates. The templates are intended to support you to create high-quality, reusable, and FAIR-aligned training materials for RDM education across the NFDI. These templates are intended to be available in summer 2027.
+
+        **Why Markdown and Git?**
+
+        The templates will be written in Markdown and published in Git repositories on [Codeberg](https://codeberg.org). This has several advantages:
+
+        - **Traceable changes:** Git records who changed what and when. Earlier versions can be restored at any time.
+        - **Collaboration:** Anyone with a Codeberg account can suggest improvements, which are reviewed before they are included.
+        - **Open format:** Markdown is plain text. It can be edited on any operating system and does not depend on software such as PowerPoint.
+        - **One source, several formats:** A website (HTML) and a PDF are generated automatically from the same Markdown files.
+        - **Independent infrastructure:** Codeberg is run by a non-profit association in Germany and is based on free software.
+
+        You do not need programming skills. Small contributions can be made directly in the browser.
     design:
       columns: '1'
 
