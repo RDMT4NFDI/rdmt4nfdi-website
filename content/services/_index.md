@@ -41,6 +41,8 @@ sections:
         - **Independent infrastructure:** Codeberg is run by a non-profit association in Germany and is based on free software.
 
         You do not need programming skills. Small contributions can be made directly in the browser.
+
+        Codeberg is the main source of the templates and the place to contribute. A mirror will be available on GitHub.
     design:
       columns: '1'
 
